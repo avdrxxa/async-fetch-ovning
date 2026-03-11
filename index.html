@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <h1>Generera aktivitet</h1>
+    <legend for="radio" class="radio1">Antal participants:
+        <label for="1">1<input value="1" type="radio" class="1" name="participants"></label>
+        <label for="2">2<input value="2" type="radio" class="2" name="participants"></label>
+        <label for="3">3<input value="3" type="radio" class="3" name="participants"></label>
+        <label for="4">4<input value="4" type="radio" class="4" name="participants"></label>
+    </legend>
+    <br>
+    <br>
+    <label for="select">Activitet:
+    <select class="aktivitet">
+        <option value="all">all</option>
+        <option value="educational">educational</option>
+        <option value="recreational">recreational</option>
+        <option value="social">social</option>
+        <option value="relaxation">relaxation</option>
+        <option value="cooking">cooking</option>
+        <option value="diy">diy</option>
+        <option value="charity">charity</option>
+        <option value="music">music</option>
+        <option value="busywork">busywork</option>
+    </select>
+    </label>
+    <br>
+    <br>
+    <label for="checkbox">Gratis?
+        <input type="checkbox" class="gratis">
+    </label>
+    <br>
+    <br>
+    <br>
+    <button>Filtera</button>
+    <div class="lista"></div>
+</body>
+</html>
